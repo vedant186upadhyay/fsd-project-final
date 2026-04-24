@@ -1,0 +1,6 @@
+{
+  "name": "Remix: SmartIntern Portal",
+  "description": "Smart Internship Finder Portal that collects and suggests internships to students based on skill-matching. Includes Student profile, Resume upload, Internship listings, skill-based matching, apply tracking, notifications, and an Admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
